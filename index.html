@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anubbis6175 · GLBasic Code, Demos &amp; Tools</title>
+  <meta name="description" content="GLBasic code, examples, notes on unofficial compiler updates, demoscene videos and browser (WASM) demos.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">// GLBasic · Demoscene · Tracker Music</p>
+    <h1>Anubbis<span class="accent">6175</span></h1>
+    <p class="tagline">GLBasic code and examples, notes on what's new in my unofficial compiler builds, demoscene videos and tools that run in the browser.</p>
+    <nav>
+      <a href="#news">What's new</a>
+      <a href="#code">Code</a>
+      <a href="#videos">Videos</a>
+      <a href="#tools">Tools</a>
+      <a href="#demos">WASM demos</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ===== WHAT'S NEW ===== -->
+  <section id="news">
+    <h2>What's new in the builds</h2>
+    <p class="note">These are write-ups of my own unofficial changes to the GLBasic compiler. No compiler binaries are shared here, just what changed and example code.</p>
+
+    <!-- Copy this <article> block for each new post. Newest at the top. -->
+    <article class="post">
+      <p class="date">12 December 2026</p>
+      <h3>Site launched</h3>
+      <p>First post. Write-ups of compiler changes, with examples, will go here.</p>
+    </article>
+  </section>
+
+  <!-- ===== CODE ===== -->
+  <section id="code">
+    <h2>Code &amp; examples</h2>
+    <p>Short GLBasic snippets. Paste your code between the <code>&lt;pre&gt;&lt;code class="glb"&gt;</code> tags and it is highlighted automatically.</p>
+
+    <article class="post">
+      <h3>Classic sine scroller bars</h3>
+      <pre><code class="glb">// Simple raster-style bars
+SETSCREEN 640, 480, 0
+LOCAL t# = 0
+
+WHILE TRUE
+  FOR i% = 0 TO 15
+    LOCAL y% = 240 + SIN(t# + i% * 12) * 150
+    DRAWRECT 0, y%, 640, 6, RGB(255, i% * 16, 64)
+  NEXT
+  INC t#, 2
+  SHOWSCREEN
+WEND</code></pre>
+    </article>
+  </section>
+
+  <!-- ===== VIDEOS ===== -->
+  <section id="videos">
+    <h2>Videos</h2>
+    <p>Demoscene, demos and tracker music (MOD / S3M / XM) on my YouTube channel.</p>
+    <p><a class="btn" href="https://www.youtube.com/@Anubbis6175" target="_blank" rel="noopener">Visit the channel on YouTube &rarr;</a></p>
+
+    <div class="grid">
+      <!-- To add a video: on YouTube press Share > Embed, or swap VIDEO_ID below
+           for the code after "watch?v=" in the video's address. -->
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="YouTube video" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="YouTube video" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TOOLS (itch.io) ===== -->
+  <section id="tools">
+    <h2>Browser tools</h2>
+    <p>Fire &amp; security training tools written in GLBasic, built for HTML5, and hosted on itch.io.</p>
+
+    <div class="grid">
+      <a class="card" href="https://paulsmith6175gmailcom.itch.io/epa-pyronix-prep" target="_blank" rel="noopener">
+        <span class="tag">HTML5 · In development</span>
+        <h3>Pyronix EPA Preparation Tool</h3>
+        <p>Practise the Pyronix engineer menus before an EPA. About 99% complete. Comments and requests for features are welcome.</p>
+      </a>
+      <a class="card" href="https://paulsmith6175gmailcom.itch.io/kentec-epa" target="_blank" rel="noopener">
+        <span class="tag">HTML5 · Test v0.5</span>
+        <h3>Kentec EPA</h3>
+        <p>EPA practice tool for the Kentec fire panel. Early test version.</p>
+      </a>
+      <a class="card" href="https://paulsmith6175gmailcom.itch.io/bc" target="_blank" rel="noopener">
+        <span class="tag">HTML5 · v1.0 in development</span>
+        <h3>Fire &amp; Security Battery Calculator</h3>
+        <p>Standby battery calculator to British Standards, with a touch of late-80s demoscene style.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== WASM DEMOS ===== -->
+  <section id="demos">
+    <h2>WASM demos</h2>
+    <p>GLBasic effects running right in the browser. Each demo goes in its own folder, e.g. <code>demos/sinebars/</code>.</p>
+    <div class="grid">
+      <a class="card" href="demos/example/index.html">
+        <span class="tag">WASM</span>
+        <h3>Example demo</h3>
+        <p>Replace this with your first demo. Put its HTML5 build files in <code>demos/example/</code>.</p>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Anubbis6175 · Made with GLBasic ·
+      <a href="https://www.youtube.com/@Anubbis6175" target="_blank" rel="noopener">YouTube</a> ·
+      <a href="https://paulsmith6175gmailcom.itch.io/" target="_blank" rel="noopener">itch.io</a></p>
+  </div>
+</footer>
+
+<script src="glbasic.js"></script>
+</body>
+</html>
